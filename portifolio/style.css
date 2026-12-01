@@ -188,11 +188,11 @@ nav .nav-contato {
 }
 
 /* ==========================
-   CARTÃO VISUAL
+   FOTO DE PERFIL REDONDA
 ========================== */
 
 .inicio-visual {
-    min-height: 380px;
+    min-height: 420px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -206,66 +206,45 @@ nav .nav-contato {
 }
 
 .circulo-1 {
-    width: 340px;
-    height: 340px;
+    width: 370px;
+    height: 370px;
 }
 
 .circulo-2 {
-    width: 270px;
-    height: 270px;
+    width: 310px;
+    height: 310px;
 }
 
-.perfil-card {
-    width: 270px;
-    padding: 30px;
-    background: linear-gradient(145deg, #21142e, #100b17);
-    border: 1px solid #573078;
-    border-radius: 18px;
+.foto-perfil {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid var(--roxo);
     position: relative;
     z-index: 2;
-    box-shadow: 0 20px 70px rgba(147, 51, 234, 0.18);
+    background: var(--fundo-card);
+    box-shadow: 0 0 35px rgba(147, 51, 234, 0.35);
+    transition: 0.4s ease;
 }
 
-.perfil-numero {
-    font-size: 11px;
-    letter-spacing: 2px;
+.foto-perfil:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 55px rgba(147, 51, 234, 0.6);
 }
 
-.perfil-inicial {
-    width: 110px;
-    height: 110px;
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
     border-radius: 50%;
-    background: linear-gradient(135deg, #9333ea, #4c1d95);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 65px;
-    font-family: 'Space Grotesk', sans-serif;
-    margin: 30px auto;
+    object-fit: cover;
+    object-position: center;
+    display: block;
 }
 
-.perfil-card h3 {
-    text-align: center;
-    font-size: 19px;
-}
-
-.perfil-card p {
-    text-align: center;
-    font-size: 12px;
-    color: var(--cinza);
-    margin-top: 5px;
-}
-
-.perfil-linha {
-    height: 1px;
-    background: var(--borda);
-    margin: 25px 0;
-}
-
-.perfil-status {
-    font-size: 11px;
-    color: #d8b4fe;
-}
+/* ==========================
+   RODAPÉ DA INTRODUÇÃO
+========================== */
 
 .inicio-rodape {
     grid-column: 1 / -1;
@@ -639,6 +618,21 @@ footer p {
 
     .inicio-visual {
         min-height: 330px;
+    }
+
+    .circulo-1 {
+        width: 300px;
+        height: 300px;
+    }
+
+    .circulo-2 {
+        width: 260px;
+        height: 260px;
+    }
+
+    .foto-perfil {
+        width: 260px;
+        height: 260px;
     }
 
     .inicio-rodape {
