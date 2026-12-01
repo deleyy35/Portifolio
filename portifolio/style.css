@@ -1,0 +1,678 @@
+
+/* ==========================
+   CONFIGURAÇÕES GERAIS
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --fundo: #08060d;
+    --fundo-card: #130e1b;
+    --roxo: #9333ea;
+    --roxo-claro: #c084fc;
+    --branco: #ffffff;
+    --cinza: #a69bb3;
+    --borda: #30203f;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--fundo);
+    color: var(--branco);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+.secao {
+    padding: 110px 10%;
+}
+
+span {
+    color: var(--roxo-claro);
+}
+
+/* ==========================
+   CABEÇALHO
+========================== */
+
+header {
+    width: 100%;
+    padding: 22px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8, 6, 13, 0.95);
+    border-bottom: 1px solid var(--borda);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--roxo-claro);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 14px;
+    color: var(--cinza);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--roxo-claro);
+}
+
+nav .nav-contato {
+    background: var(--roxo);
+    padding: 10px 20px;
+    color: white;
+    border-radius: 7px;
+}
+
+/* ==========================
+   INÍCIO
+========================== */
+
+.inicio {
+    min-height: 85vh;
+    padding: 100px 10% 70px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(147, 51, 234, 0.17),
+            transparent 35%
+        ),
+        var(--fundo);
+}
+
+.subtitulo {
+    color: var(--roxo-claro);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.inicio h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(45px, 6vw, 75px);
+    line-height: 1.1;
+    margin: 25px 0;
+    letter-spacing: -3px;
+}
+
+.inicio h1 span {
+    color: var(--roxo-claro);
+}
+
+.inicio h2 {
+    color: #ded4e8;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.inicio-texto p {
+    color: var(--cinza);
+    max-width: 550px;
+}
+
+.inicio-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.botao-principal,
+.botao-secundario {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.botao-principal {
+    background: var(--roxo);
+    color: white;
+}
+
+.botao-principal:hover {
+    background: #7e22ce;
+    transform: translateY(-3px);
+}
+
+.botao-secundario {
+    border: 1px solid var(--borda);
+    color: white;
+}
+
+.botao-secundario:hover {
+    border-color: var(--roxo-claro);
+    color: var(--roxo-claro);
+}
+
+/* ==========================
+   CARTÃO VISUAL
+========================== */
+
+.inicio-visual {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.circulo {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(192, 132, 252, 0.3);
+}
+
+.circulo-1 {
+    width: 340px;
+    height: 340px;
+}
+
+.circulo-2 {
+    width: 270px;
+    height: 270px;
+}
+
+.perfil-card {
+    width: 270px;
+    padding: 30px;
+    background: linear-gradient(145deg, #21142e, #100b17);
+    border: 1px solid #573078;
+    border-radius: 18px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 20px 70px rgba(147, 51, 234, 0.18);
+}
+
+.perfil-numero {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.perfil-inicial {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #9333ea, #4c1d95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+    font-family: 'Space Grotesk', sans-serif;
+    margin: 30px auto;
+}
+
+.perfil-card h3 {
+    text-align: center;
+    font-size: 19px;
+}
+
+.perfil-card p {
+    text-align: center;
+    font-size: 12px;
+    color: var(--cinza);
+    margin-top: 5px;
+}
+
+.perfil-linha {
+    height: 1px;
+    background: var(--borda);
+    margin: 25px 0;
+}
+
+.perfil-status {
+    font-size: 11px;
+    color: #d8b4fe;
+}
+
+.inicio-rodape {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--borda);
+    padding-top: 20px;
+    margin-top: 35px;
+}
+
+.inicio-rodape span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* ==========================
+   TÍTULOS DAS SEÇÕES
+========================== */
+
+.titulo-secao {
+    margin-bottom: 50px;
+}
+
+.titulo-secao > span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.titulo-secao h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(32px, 4vw, 45px);
+    margin: 12px 0;
+    letter-spacing: -1px;
+}
+
+.titulo-secao p {
+    color: var(--cinza);
+    max-width: 550px;
+}
+
+.titulo-secao h2 span {
+    color: var(--roxo-claro);
+}
+
+/* ==========================
+   SOBRE MIM
+========================== */
+
+.sobre {
+    background: #0e0915;
+}
+
+.sobre-conteudo {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.sobre-apresentacao h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 28px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.sobre-apresentacao h3 span {
+    color: var(--roxo-claro);
+}
+
+.sobre-apresentacao p {
+    color: var(--cinza);
+    margin-bottom: 18px;
+}
+
+.sobre-destaques {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.destaque {
+    background: var(--fundo-card);
+    padding: 22px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.destaque:hover {
+    border-color: var(--roxo);
+    transform: translateX(5px);
+}
+
+.destaque strong {
+    display: block;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    color: var(--roxo-claro);
+}
+
+.destaque span {
+    font-size: 13px;
+    color: var(--cinza);
+}
+
+/* ==========================
+   HABILIDADES
+========================== */
+
+.habilidades-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.habilidade-card {
+    background: var(--fundo-card);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 25px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.habilidade-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--roxo);
+    box-shadow: 0 15px 35px rgba(147, 51, 234, 0.1);
+}
+
+.habilidade-numero {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 11px;
+    color: #76518f;
+}
+
+.habilidade-icone {
+    width: 55px;
+    height: 55px;
+    background: rgba(147, 51, 234, 0.15);
+    border: 1px solid #67349b;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--roxo-claro);
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.habilidade-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 10px;
+}
+
+.habilidade-card p {
+    color: var(--cinza);
+    font-size: 13px;
+}
+
+/* ==========================
+   PROJETOS
+========================== */
+
+.projetos {
+    background: #0e0915;
+}
+
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.projeto-card {
+    background: var(--fundo-card);
+    border: 1px solid var(--borda);
+    border-radius: 13px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.projeto-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--roxo);
+}
+
+.projeto-imagem {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background: linear-gradient(135deg, #32134e, #130b1d);
+}
+
+.projeto-imagem > span {
+    position: absolute;
+    top: 15px;
+    left: 18px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.projeto-2 {
+    background: linear-gradient(135deg, #23133c, #481b68);
+}
+
+.projeto-3 {
+    background: linear-gradient(135deg, #180c27, #54217c);
+}
+
+.projeto-simbolo {
+    font-size: 65px;
+    color: #e9d5ff;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.projeto-info {
+    padding: 25px;
+}
+
+.projeto-categoria {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.projeto-info h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.projeto-info p {
+    color: var(--cinza);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.projeto-tecnologia {
+    display: inline-block;
+    background: rgba(147, 51, 234, 0.15);
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+/* ==========================
+   CONTATO
+========================== */
+
+.contato-conteudo {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+    padding: 55px;
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(147, 51, 234, 0.2),
+            transparent 40%
+        ),
+        #140c20;
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+}
+
+.contato h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(35px, 5vw, 52px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.contato h2 span {
+    color: var(--roxo-claro);
+}
+
+.contato p {
+    color: var(--cinza);
+    max-width: 450px;
+}
+
+.contato-card {
+    background: rgba(8, 6, 13, 0.7);
+    border: 1px solid var(--borda);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.contato-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.contato-card .botao-principal {
+    margin-top: 25px;
+}
+
+/* ==========================
+   RODAPÉ
+========================== */
+
+footer {
+    padding: 30px 10%;
+    background: #050309;
+    border-top: 1px solid var(--borda);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p {
+    color: var(--cinza);
+    font-size: 12px;
+    text-align: center;
+}
+
+.voltar-topo {
+    color: var(--roxo-claro);
+    font-size: 13px;
+}
+
+/* ==========================
+   RESPONSIVIDADE
+========================== */
+
+@media (max-width: 1000px) {
+
+    .habilidades-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projetos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sobre-conteudo {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 18px 6%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .inicio {
+        padding: 70px 7% 35px;
+        grid-template-columns: 1fr;
+    }
+
+    .inicio-visual {
+        min-height: 330px;
+    }
+
+    .inicio-rodape {
+        gap: 15px;
+    }
+
+    .inicio-rodape span {
+        font-size: 8px;
+    }
+
+    .secao {
+        padding: 75px 7%;
+    }
+
+    .sobre-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .habilidades-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projetos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-conteudo {
+        grid-template-columns: 1fr;
+        padding: 30px 22px;
+        gap: 30px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
