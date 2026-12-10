@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -21,6 +20,7 @@
             <a href="#sobre">Sobre mim</a>
             <a href="#habilidades">Habilidades</a>
             <a href="#projetos">Projetos</a>
+            <a href="#video">Vídeo</a>
             <a href="#contato" class="nav-contato">Contato ↗</a>
         </nav>
     </header>
@@ -121,8 +121,8 @@
 
                     <p>
                         Também participei de projetos práticos,
-                        como um detector de metais e um gerador
-                        de energia eólica, experiências que
+                        como um gerador de energia eólica e
+                        desenvolvimento web, experiências que
                         contribuíram para meu aprendizado.
                     </p>
 
@@ -178,63 +178,43 @@
             <div class="habilidades-grid">
 
                 <div class="habilidade-card">
-
                     <span class="habilidade-numero">01</span>
-
                     <div class="habilidade-icone">HTML</div>
-
                     <h3>HTML</h3>
-
                     <p>
                         Estruturação de páginas e organização
                         de conteúdos para a web.
                     </p>
-
                 </div>
 
                 <div class="habilidade-card">
-
                     <span class="habilidade-numero">02</span>
-
                     <div class="habilidade-icone">CSS</div>
-
                     <h3>CSS</h3>
-
                     <p>
                         Estilização de páginas, cores,
                         layouts e elementos visuais.
                     </p>
-
                 </div>
 
                 <div class="habilidade-card">
-
                     <span class="habilidade-numero">03</span>
-
                     <div class="habilidade-icone">GH</div>
-
                     <h3>GitHub</h3>
-
                     <p>
                         Armazenamento, organização e
                         compartilhamento de códigos.
                     </p>
-
                 </div>
 
                 <div class="habilidade-card">
-
                     <span class="habilidade-numero">04</span>
-
                     <div class="habilidade-icone">TI</div>
-
                     <h3>Informática</h3>
-
                     <p>
                         Conhecimentos técnicos adquiridos
                         durante minha formação no CETEP.
                     </p>
-
                 </div>
 
             </div>
@@ -258,52 +238,114 @@
 
             </div>
 
+
+            <!-- CARROSSEL DE FOTOS -->
+            <div class="carrossel">
+
+                <input type="radio" name="foto" id="foto1" checked>
+                <input type="radio" name="foto" id="foto2">
+                <input type="radio" name="foto" id="foto3">
+                <input type="radio" name="foto" id="foto4">
+
+                <div class="carrossel-imagens">
+
+                    <div class="slide slide1">
+
+                        <img src="foto1.jpeg" alt="Primeira foto">
+
+                        <label for="foto4" class="anterior">&#10094;</label>
+                        <label for="foto2" class="proximo">&#10095;</label>
+
+                    </div>
+
+                    <div class="slide slide2">
+
+                        <img src="foto2.jpeg" alt="Segunda foto">
+
+                        <label for="foto1" class="anterior">&#10094;</label>
+                        <label for="foto3" class="proximo">&#10095;</label>
+
+                    </div>
+
+                    <div class="slide slide3">
+
+                        <img src="foto3.jpg" alt="Terceira foto">
+
+                        <label for="foto2" class="anterior">&#10094;</label>
+                        <label for="foto4" class="proximo">&#10095;</label>
+
+                    </div>
+
+                    <div class="slide slide4">
+
+                        <img src="foto4.jpg" alt="Quarta foto">
+
+                        <label for="foto3" class="anterior">&#10094;</label>
+                        <label for="foto1" class="proximo">&#10095;</label>
+
+                    </div>
+
+                </div>
+
+                <div class="indicadores">
+
+                    <label for="foto1"></label>
+                    <label for="foto2"></label>
+                    <label for="foto3"></label>
+                    <label for="foto4"></label>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARDS DOS PROJETOS -->
             <div class="projetos-grid">
 
-                <!-- PROJETO 1 -->
                 <article class="projeto-card">
 
                     <div class="projeto-imagem projeto-1">
-
                         <span>PROJETO 01</span>
-
-                        <div class="projeto-simbolo">⌁</div>
-
+                        <div class="projeto-simbolo">&lt;/&gt;</div>
                     </div>
 
                     <div class="projeto-info">
 
                         <span class="projeto-categoria">
-                            PROJETO PRÁTICO
+                            SOLUÇÕES WEB
                         </span>
 
-                        <h3>Detector de Metais</h3>
+                        <h3>Sites para Empresas</h3>
 
                         <p>
-                            Projeto desenvolvido durante
-                            as atividades práticas do curso,
-                            com o objetivo de identificar
-                            a presença de objetos metálicos.
+                            Projeto voltado para ajudar empresas
+                            a terem presença digital com sites
+                            modernos, responsivos e bem estruturados.
                         </p>
 
-                        <span class="projeto-tecnologia">
-                            Tecnologia • Eletrônica
-                        </span>
+                        <div class="projeto-rodape-card">
+                            <span class="projeto-tecnologia">
+                                Web • Presença Digital
+                            </span>
+
+                            <a href="https://devfrg.vercel.app"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="botao-projeto">
+                                Visitar site ↗
+                            </a>
+                        </div>
 
                     </div>
 
                 </article>
 
 
-                <!-- PROJETO 2 -->
                 <article class="projeto-card">
 
                     <div class="projeto-imagem projeto-2">
-
                         <span>PROJETO 02</span>
-
                         <div class="projeto-simbolo">✳</div>
-
                     </div>
 
                     <div class="projeto-info">
@@ -330,15 +372,11 @@
                 </article>
 
 
-                <!-- PROJETO 3 -->
                 <article class="projeto-card">
 
                     <div class="projeto-imagem projeto-3">
-
                         <span>PROJETO 03</span>
-
-                        <div class="projeto-simbolo">&lt;/&gt;</div>
-
+                        <div class="projeto-simbolo">✦</div>
                     </div>
 
                     <div class="projeto-info">
@@ -347,23 +385,59 @@
                             DESENVOLVIMENTO WEB
                         </span>
 
-                        <h3>Meu Portfólio</h3>
+                        <h3>Site de Estética</h3>
 
                         <p>
-                            Criação de um site pessoal
-                            utilizando HTML e CSS para
-                            apresentar minha história,
-                            habilidades e projetos.
+                            Projeto web desenvolvido para apresentação
+                            de serviços de estética, com layout moderno,
+                            foco na experiência visual e navegação clara.
                         </p>
 
-                        <span class="projeto-tecnologia">
-                            HTML • CSS
-                        </span>
+                        <div class="projeto-rodape-card">
+                            <span class="projeto-tecnologia">
+                                HTML • CSS
+                            </span>
+
+                            <a href="https://project-mu-ten-57.vercel.app/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="botao-projeto">
+                                Visitar site ↗
+                            </a>
+                        </div>
 
                     </div>
 
                 </article>
 
+            </div>
+
+        </section>
+
+
+        <!-- VÍDEO EM DESTAQUE -->
+        <section class="video-destaque secao" id="video">
+
+            <div class="titulo-secao">
+
+                <span>03.5 — CONTEÚDO EM VÍDEO</span>
+
+                <h2>Vídeo em destaque<span>.</span></h2>
+
+                <p>
+                    Conteúdo sobre tecnologia, informática e projetos
+                    que inspiram minha trajetória.
+                </p>
+
+            </div>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/kirjakF8yh4?si=7hKikbuuSB6cfFUc"
+                    title="Vídeo sobre tecnologia e informática"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
             </div>
 
         </section>
