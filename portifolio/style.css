@@ -1,3 +1,4 @@
+
 /* ==========================
    CONFIGURAÇÕES GERAIS
 ========================== */
@@ -5,13 +6,13 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
-    --fundo: #08060d;
-    --fundo-card: #130e1b;
+    --fundo: #08050d;
+    --fundo-card: #130d1c;
     --roxo: #9333ea;
     --roxo-claro: #c084fc;
     --branco: #ffffff;
-    --cinza: #a69bb3;
-    --borda: #30203f;
+    --cinza: #b8acc5;
+    --borda: #44245f;
 }
 
 * {
@@ -44,7 +45,6 @@ section {
 span {
     color: var(--roxo-claro);
 }
-
 
 /* ==========================
    CABEÇALHO
@@ -97,7 +97,6 @@ nav .nav-contato {
     color: white;
     border-radius: 7px;
 }
-
 
 /* ==========================
    INÍCIO
@@ -188,7 +187,6 @@ nav .nav-contato {
     color: var(--roxo-claro);
 }
 
-
 /* ==========================
    FOTO DE PERFIL
 ========================== */
@@ -244,7 +242,6 @@ nav .nav-contato {
     display: block;
 }
 
-
 /* ==========================
    RODAPÉ DA INTRODUÇÃO
 ========================== */
@@ -262,7 +259,6 @@ nav .nav-contato {
     font-size: 10px;
     letter-spacing: 2px;
 }
-
 
 /* ==========================
    TÍTULOS DAS SEÇÕES
@@ -293,7 +289,6 @@ nav .nav-contato {
 .titulo-secao h2 span {
     color: var(--roxo-claro);
 }
-
 
 /* ==========================
    SOBRE MIM
@@ -357,7 +352,6 @@ nav .nav-contato {
     color: var(--cinza);
 }
 
-
 /* ==========================
    HABILIDADES
 ========================== */
@@ -414,7 +408,6 @@ nav .nav-contato {
     color: var(--cinza);
     font-size: 13px;
 }
-
 
 /* ==========================
    PROJETOS
@@ -526,7 +519,6 @@ nav .nav-contato {
     background: #7e22ce;
     transform: translateY(-2px);
 }
-
 
 /* ==========================
    CARROSSEL DE FOTOS
@@ -651,7 +643,6 @@ nav .nav-contato {
     opacity: 1;
 }
 
-
 /* ==========================
    VÍDEO EM DESTAQUE
 ========================== */
@@ -674,7 +665,6 @@ nav .nav-contato {
     border: 0;
     display: block;
 }
-
 
 /* ==========================
    CONTATO
@@ -729,7 +719,6 @@ nav .nav-contato {
     margin-top: 25px;
 }
 
-
 /* ==========================
    RODAPÉ
 ========================== */
@@ -754,7 +743,6 @@ footer p {
     color: var(--roxo-claro);
     font-size: 13px;
 }
-
 
 /* ==========================
    RESPONSIVIDADE
